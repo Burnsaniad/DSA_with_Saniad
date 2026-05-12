@@ -1,0 +1,9 @@
+Enter edges (u v weight):
+Enter source node: 
+Vertex  Distance from Source
+0       0
+1       5
+2       4
+3       3
+4       1
+5       2

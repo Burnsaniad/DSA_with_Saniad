@@ -1,0 +1,6 @@
+B - F weight: 2
+C - D weight: 2
+D - F weight: 3
+E - C weight: 3
+A - D weight: 4
+Total cost of MST: 14
