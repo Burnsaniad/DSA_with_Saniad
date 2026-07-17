@@ -1,1 +1,0 @@
-{"name":"Local: problem","url":"/home/saniad/problem_solving/problem.cpp","tests":[{"id":1736500859738,"input":".-.--","output":"012"},{"id":1736500871128,"input":"--.","output":"20"},{"id":1736500893234,"input":"-..-.--","output":"1012"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/saniad/problem_solving/problem.cpp","group":"local","local":true}
