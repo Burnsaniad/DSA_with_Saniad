@@ -3,7 +3,8 @@
 #include <queue>
 using namespace std;
 
-int main() {
+int main()
+{
     int N, E;
 
     cout << "Enter number of Nodes and Edges: ";
@@ -14,7 +15,8 @@ int main() {
 
     cout << "Enter Edges (u v):" << endl;
 
-    for (int i = 0; i < E; i++) {
+    for (int i = 0; i < E; i++)
+    {
         int u, v;
         cin >> u >> v;
 
@@ -32,14 +34,17 @@ int main() {
 
     cout << "BFS Traversal: ";
 
-    while (!q.empty()) {
+    while (!q.empty())
+    {
         int node = q.front();
         q.pop();
 
         cout << node << " ";
 
-        for (int neighbor : adj[node]) {
-            if (!visited[neighbor]) {
+        for (int neighbor : adj[node])
+        {
+            if (!visited[neighbor])
+            {
                 visited[neighbor] = true;
                 q.push(neighbor);
             }

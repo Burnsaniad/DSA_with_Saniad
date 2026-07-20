@@ -28,7 +28,7 @@ int main() {
 
     cout << "Maximum Value: " << dp[n][W] << endl;
 
-    // 🔷 Backtracking to find selected items
+    // Backtracking to find selected items
     int w = W;
     cout << "Selected items are: \n";
 

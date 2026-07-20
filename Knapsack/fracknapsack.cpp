@@ -42,6 +42,7 @@ int main() {
 
     double result = fractionalKnapsack(capacity, items);
 
-    cout <<"Maximum profit: "<< setprecision(2) << result << endl;
+    cout<< fixed << setprecision(2);
+    cout <<"Maximum profit: " << result << endl;
     return 0;
 }
